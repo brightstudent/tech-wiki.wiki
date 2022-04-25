@@ -6,7 +6,7 @@
 
 ### Job Stories
 
-1. Wanneer ik naar een event wil gaan wil ik beschikb1. are ritten filteren op locatie zodat ik alleen de ritten in de buurt krijg.
-1. Wanneer ik op locatie filter, wil ik kunnen specificeren hoe ver de rit van mij is zodat ik alleen maar relevante resultaten kijg. 
+1. Wanneer ik naar een evenement wil gaan, wil ik beschikbare ritten filteren op locatie, zodat ik alleen de ritten in de buurt krijg.
+1. Wanneer ik op locatie filter, wil ik kunnen specificeren hoe ver de rit van mij is, zodat ik alleen maar relevante resultaten krijg. 
 1. Wanneer ik mee wil rijden, wil ik kunnen aanmelden, zodat ik met de chauffeur kan afstemmen. 
 
