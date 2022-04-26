@@ -1,19 +1,20 @@
 # Concept
-## Samen reizen om CO2 te verminderen. (share a seat)
-* Je geeft aan naar welke evenement je gaat en hoeveel plekken je in de auto hebt. 
-* Mensen kunnen reageren en mee reizen. 
-* Aan het eind van de rit kun je kosten delen.
+## Date your food
+Date your food is een concept waar je restaurants in de buurt visueel kunt ontdekken. Je krijg gebaseerd op locatie restaurants te zien die je kunt afwijzen of toevoegen aan je favorieten lijst.
+* Er moet data worden opgehaald van een server om te presenteren aan de gebruiker
+* De data moet gefilterd worden gebaseerd op locatie.
+* De data kan in opgeslagen worden om later terug te vinden.
 
 ### Job Stories
 
-1. Wanneer ik naar een evenement wil gaan, wil ik beschikbare ritten filteren op locatie, zodat ik alleen de ritten in de buurt krijg.
-1. Wanneer ik op locatie filter, wil ik kunnen specificeren hoe ver de rit van mij is, zodat ik alleen maar relevante resultaten krijg. 
-1. Wanneer ik mee wil rijden, wil ik kunnen aanmelden, zodat ik met de chauffeur kan afstemmen. 
-1. Wanneer ik met iemand mee mag reizen, wil ik een melding krijgen, zodat ik me niet voor anderen ritten ga aanmelden of juist om die af te zeggen.
-1. Wanneer ik voor een rit heb aangemeld, wil ik mijn locatie aangeven, zodat ik op de juiste plek opgehaald kan worden. 
+1. Wanneer ik uiteten wil, wil ik alle restaurants in de buurt kunnen zien, zodat ik een keuze kan maken.
+1. Wanneer ik op locatie filter, wil ik kunnen specificeren hoe ver, zodat ik alleen maar relevante resultaten krijg. 
+1. Wanneer ik een restaurant goed vind, wil ik deze kunnen bewaren, zodat ik het later terug kan vinden.
+1. Wanneer ik lijst aan restaurants heb gemaakt, wil ik deze kunnen opslaan, zodat ik altijd bij deze lijst kan.
+1. Wanneer ik dieet wensen heb, wil ik in de app daarop gaan zoeken, zodat ik niet te veel tijd verspil aan restaurants die daar niet aan voldoen.
+1. Wanneer ik een goed restaurant heb gevonden, wil ik deze kunnen contacteren, zodat ik kan reserveren.
+1. Wanneer ik een goed restaurant heb gevonden, wil ik het adres weten, zodat daarheen kan navigeren.
 
 ### Doelgroep
 
-Dit concept kan goed gebruikt worden voor voetbal wedstrijden. Als voetbal fan heb je al een band met elkaar, namelijk dat je hetzelfde team support. En als je ook met de auto gaat, dan heb je ongetwijfeld dezelfde frustraties. Dat is dat het erg druk is en je misschien moeilijk een parkeerplek vindt. 
-
-Door het gebruiken van de app bespaar je niet alleen CO2 maar ook centjes omdat je niet alleen voor de benzine en parkeer kosten hoeft te betalen. 
+Dit concept zou goed kunnen werken voor foodies, food reviewers en city trippers.
