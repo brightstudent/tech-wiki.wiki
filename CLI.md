@@ -1,1 +1,9 @@
 # Command Line Interface
+A command-line interface (CLI) is a text-based user interface (UI) used to run programs, manage computer files and interact with the computer. Command-line interfaces are also called command-line user interfaces, console user interfaces and character user interfaces. CLIs accept as input commands that are entered by keyboard; the commands invoked at the command prompt are then run by the computer.
+
+## Why do us it
+During this course we will be using the CLI to establish a connection with GitHub. This enables us to clone a repository and work on it locally. Any changes made to the repository can also be pushed to GitHub using the CLI. 
+
+Although these tasks can be completed using the GUI, it's slightly faster and easier using the CLI. Especially since you can access the terminal straight from visual studio code. 
+
+## Command lines 
