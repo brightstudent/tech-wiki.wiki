@@ -10,10 +10,8 @@ Although these tasks can be completed using the GUI, it's slightly faster and ea
 
 These two names are frequently used interchangeably. A terminal is a piece of software that launches and connects to a shell. Your session and session environment are defined by a shell (where things like the prompt and shortcuts might be customized). The command line is where you type commands while the cursor blinks.
 
-## Basic built-in terminal commands
-Let's get started with some terminal commands! Here are a few of the things the command line can perform out of the box.
-
-1. Navigate your computer's file system along with base level tasks such as create, copy, rename and delete:
+## Built-in terminal commands
+Basic built-in terminal commands help allows you to navigate your computer's file system along with base level tasks such as create, copy, rename and delete:
 > * Move around your directory structure: `cd`
 > * Create directories: `mkdir`
 > * Create files (and modify their metadata): `touch`
