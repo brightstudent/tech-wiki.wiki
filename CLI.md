@@ -6,7 +6,7 @@ During this course we will be using the CLI to establish a connection with GitHu
 
 Although these tasks can be completed using the GUI, it's slightly faster and easier using the CLI. Especially since you can access the terminal straight from visual studio code. 
 
-### hat's the difference between a command line and a terminal?
+### What's the difference between a command line and a terminal?
 
 These two names are frequently used interchangeably. A terminal is a piece of software that launches and connects to a shell. Your session and session environment are defined by a shell (where things like the prompt and shortcuts might be customized). The command line is where you type commands while the cursor blinks.
 
