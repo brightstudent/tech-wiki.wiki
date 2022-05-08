@@ -19,5 +19,5 @@ Date your food is een concept waar je restaurants in de buurt visueel kunt ontde
 
 Dit concept zou goed kunnen werken voor foodies, food reviewers en city trippers.
 
-### Schermen
+### Interface schermen
 ![](https://github.com/brightstudent/tech-wiki/blob/main/images/important-screens.png?raw=true)
